@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+}   
+
+@font-face {
+    font-family: 'anime';
+    src: url('./go3v2.ttf') format('truetype');
+}
+
+.bg-img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.nav{
+   position: absolute;
+   top:20px;
+   left:30px;
+   right:60px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.ul{
+    display: flex;
+    gap:40px;
+    list-style: none;
+    color: aliceblue;
+    font-size: larger;
+}
+.icon {
+    display: flex;
+    gap: 30px;
+    margin-right:60px;
+    color: aliceblue;
+    filter: invert();
+    height: 30px;
+    width: 30px;
+}
+
+a{
+    color: aliceblue;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.txt{
+   
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: absolute;
+    top: 50%;
+    left: 61%;
+    transform: translate(-50%, -50%);
+    color: aliceblue;
+    width:80%;
+}
+
+.txt h1{
+   
+    font-size: 100px;
+    font-weight: 500;
+    font-family: 'anime';
+   
+}
+
+.txt :first-child{
+    position: absolute;
+    top: -12px;
+    font-size: 27px;
+    font-weight: 700;
+   
+}
+
+.txt :nth-child(3){
+    position: absolute;
+    left:590px;
+    top: 96px;
+    font-size: 27px;
+    font-weight: 700;
+   
+}
+
+.v{
+    position: absolute;
+    top: 145%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: aliceblue;
+    text-align: center;
+    font-family: 'anime';
+}
+.v.p p{
+    font-size: 20px;
+    font-weight: 400; 
+    width:30%;  
+}
+
+.p{
+    display: flex;
+    gap: 70px;
+    margin-top: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
